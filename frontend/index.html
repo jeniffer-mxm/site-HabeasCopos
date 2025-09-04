@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HC Espetos & Kits de Churrasco</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="img/logo.png" alt="HC Espetos" class="logo-img">
+                    <span class="logo-text"></span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                    <li><a href="#kits" class="nav-link">Kits de Churrasco</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <img src="img/hero-bg.jpg" alt="Churrasco" class="hero-img">
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Habeas Copos</h1>
+            <p class="hero-subtitle">Espetos & Kits de Churrasco.</p>
+            <p class="hero-subtitle">Praticidade, sabor e qualidade direto na sua mesa.</p>
+            <button class="cta-button" onclick="scrollToContact()">
+                <i class="fas fa-fire"></i>
+                Faça seu Pedido
+            </button>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section id="cardapio" class="cardapio">
+        <div class="container">
+            <h2 class="section-title">Nosso Cardápio</h2>
+            <p class="section-subtitle">Espetos congelados de alta qualidade</p>
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="img/espeto1.jpg" alt="Espeto de Carne" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Espeto de Carne Bovina</h3>
+                        <p class="card-description">Cubos suculentos de carne bovina temperada</p>
+                        <div class="card-price">R$ 15,90</div>
+                        <button class="card-button">Pedir Agora</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/espeto2.jpg" alt="Espeto de Frango" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Espeto de Frango</h3>
+                        <p class="card-description">Pedaços de frango marinado no tempero especial</p>
+                        <div class="card-price">R$ 12,90</div>
+                        <button class="card-button">Pedir Agora</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/espeto3.jpg" alt="Espeto de Linguiça" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Espeto de Linguiça</h3>
+                        <p class="card-description">Linguiça artesanal defumada em fatias</p>
+                        <div class="card-price">R$ 13,90</div>
+                        <button class="card-button">Pedir Agora</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/espeto4.jpg" alt="Espeto Misto" class="card-img">
+                    <div class="card-content">
+                        <h3 class="card-title">Espeto Misto</h3>
+                        <p class="card-description">Combinação de carne, frango e linguiça</p>
+                        <div class="card-price">R$ 17,90</div>
+                        <button class="card-button">Pedir Agora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kits Section -->
+    <section id="kits" class="kits">
+        <div class="container">
+            <h2 class="section-title">Kits de Churrasco</h2>
+            <p class="section-subtitle">Kits completos para sua festa</p>
+            <div class="kits-grid">
+                <div class="kit-card">
+                    <img src="img/kit1.jpg" alt="Kit Família" class="kit-img">
+                    <div class="kit-content">
+                        <h3 class="kit-title">Kit Família</h3>
+                        <p class="kit-description">Perfeito para 4-6 pessoas</p>
+                        <ul class="kit-items">
+                            <li>8 Espetos de Carne</li>
+                            <li>6 Espetos de Frango</li>
+                            <li>4 Espetos de Linguiça</li>
+                            <li>Carvão Incluso</li>
+                        </ul>
+                        <div class="kit-price">R$ 89,90</div>
+                        <button class="kit-button">Comprar Kit</button>
+                    </div>
+                </div>
+                <div class="kit-card">
+                    <img src="img/kit2.jpg" alt="Kit Amigos" class="kit-img">
+                    <div class="kit-content">
+                        <h3 class="kit-title">Kit Amigos</h3>
+                        <p class="kit-description">Ideal para 8-10 pessoas</p>
+                        <ul class="kit-items">
+                            <li>12 Espetos de Carne</li>
+                            <li>10 Espetos de Frango</li>
+                            <li>8 Espetos de Linguiça</li>
+                            <li>Carvão + Acendedor</li>
+                        </ul>
+                        <div class="kit-price">R$ 149,90</div>
+                        <button class="kit-button">Comprar Kit</button>
+                    </div>
+                </div>
+                <div class="kit-card premium">
+                    <div class="premium-badge">Premium</div>
+                    <img src="img/kit3.jpg" alt="Kit Premium" class="kit-img">
+                    <div class="kit-content">
+                        <h3 class="kit-title">Kit Premium</h3>
+                        <p class="kit-description">Para grandes eventos - 15+ pessoas</p>
+                        <ul class="kit-items">
+                            <li>20 Espetos de Carne Premium</li>
+                            <li>15 Espetos de Frango</li>
+                            <li>12 Espetos de Linguiça</li>
+                            <li>Carvão Premium + Acessórios</li>
+                        </ul>
+                        <div class="kit-price">R$ 249,90</div>
+                        <button class="kit-button">Comprar Kit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <h2 class="section-title">Sobre Nós</h2>
+                    <p class="sobre-description">
+                        A Habeas Copos nasceu da paixão pelo churrasco tradicional brasileiro. 
+                        Há mais de 5 anos, preparamos espetos congelados com a mesma dedicação 
+                        e tempero que fazíamos para nossa família.
+                    </p>
+                    <p class="sobre-description">
+                        Nossa missão é levar praticidade sem perder a qualidade. Todos os nossos 
+                        produtos são preparados com ingredientes selecionados e congelados no ponto 
+                        ideal para preservar o sabor e a suculência.
+                    </p>
+                    <div class="sobre-features">
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span>Qualidade Premium</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-snowflake"></i>
+                            <span>Congelamento Rápido</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <span>Tradição de 10 Anos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="sobre-image">
+                    <img src="img/sobre.jpg" alt="Sobre HC Espetos" class="sobre-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">Faça seu pedido ou tire suas dúvidas</p>
+            <div class="contato-content">
+                <form class="contato-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="nome" name="nome" placeholder="Seu Nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefone" name="telefone" placeholder="Seu Telefone" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensagem" name="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">
+                        <i class="fab fa-whatsapp"></i>
+                        Enviar pelo WhatsApp
+                    </button>
+                </form>
+                <div class="contato-info">
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/5521996310471" class="social-link whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contato-endereco">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Rua Francisco Fava, 843 - Bairro Universitário, Uberaba/MG</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#inicio">Início</a>
+                    <a href="#cardapio">Cardápio</a>
+                    <a href="#kits">Kits de Churrasco</a>
+                    <a href="#sobre">Sobre Nós</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-link">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="#" class="footer-social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/5521996310471" class="footer-social-link">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Habeas Copos. Todos os direitos reservados.</p>
+                <p>Registrado no CONVALE/SIM</p>
+            </div>
+            <div class="footer-developer">
+                <p>Desenvolvido por Jeniffer Maximo | Dev.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
