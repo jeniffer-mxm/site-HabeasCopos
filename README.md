@@ -2,33 +2,6 @@
 
 Site moderno e responsivo para empresa de espetos congelados e kits de churrasco.
 
-## 🏗️ Estrutura do Projeto
-
-```
-hc-espetos/
-├── frontend/           # Interface do usuário (HTML, CSS, JS)
-│   ├── index.html     # Página principal
-│   ├── css/
-│   │   └── style.css  # Estilos principais
-│   ├── js/
-│   │   └── script.js  # Funcionalidades JavaScript
-│   └── img/           # Imagens do site
-│       ├── logo.png   # Logo da empresa
-│       ├── hero-bg.jpg # Imagem de fundo do banner
-│       ├── espeto1.jpg # Espeto de carne
-│       ├── espeto2.jpg # Espeto de frango
-│       ├── espeto3.jpg # Espeto de linguiça
-│       ├── espeto4.jpg # Espeto misto
-│       ├── kit1.jpg   # Kit família
-│       ├── kit2.jpg   # Kit amigos
-│       ├── kit3.jpg   # Kit premium
-│       └── sobre.jpg  # Imagem sobre nós
-├── backend/           # Servidor Python (Flask)
-│   ├── app.py        # Aplicação principal
-│   └── requirements.txt # Dependências Python
-└── README.md         # Este arquivo
-```
-
 ## 🎨 Design
 
 - **Cores principais:** Laranja (#ff8a00), Preto (#000000), Branco (#ffffff)
@@ -89,47 +62,6 @@ O site está configurado para enviar mensagens para o WhatsApp número: **+55 21
 - Botões de produtos criam mensagens automáticas
 - Botões de kits incluem detalhes dos produtos
 
-## 🛠️ Personalização
-
-### Alterar Número do WhatsApp
-Edite o arquivo `frontend/js/script.js` e altere:
-```javascript
-const whatsappNumber = '5521996310471'; // Seu número aqui
-```
-
-### Alterar Cores
-Edite o arquivo `frontend/css/style.css` e procure por:
-```css
-/* Cor laranja principal */
-#ff8a00
-
-/* Cor laranja clara */  
-#ffb347
-```
-
-### Substituir Logo
-Substitua o arquivo `frontend/img/logo.png` pela sua logo
-
-### Alterar Produtos/Preços
-Edite diretamente no arquivo `frontend/index.html` nas seções:
-- `#cardapio` - para espetos
-- `#kits` - para kits de churrasco
-
-## 📸 Imagens Incluídas
-
-Todas as imagens estão na pasta `frontend/img/`:
-
-- **hero-bg.jpg** - Fundo do banner principal
-- **espeto1.jpg** - Espeto de carne bovina
-- **espeto2.jpg** - Espeto de frango  
-- **espeto3.jpg** - Espeto de linguiça
-- **espeto4.jpg** - Espeto misto
-- **kit1.jpg** - Kit família
-- **kit2.jpg** - Kit amigos
-- **kit3.jpg** - Kit premium
-- **sobre.jpg** - Imagem seção sobre nós
-- **logo.png** - Logo da empresa (fictícia)
-
 ## 🌐 Funcionalidades Web
 
 - ✅ Site totalmente responsivo
@@ -148,11 +80,3 @@ Todas as imagens estão na pasta `frontend/img/`:
 
 ---
 
-### 💡 Dicas de Uso
-
-1. **Para usar em produção:** Hospede os arquivos da pasta `frontend` em qualquer servidor web
-2. **Para desenvolvimento:** Use o servidor local Python ou qualquer servidor de desenvolvimento
-3. **Para customizar:** Edite os arquivos HTML, CSS e JS conforme necessário
-4. **Para integrar backend:** Configure as variáveis de ambiente no arquivo `.env`
-
-**O site está pronto para uso!** 🔥"# site-HabeasCopos
